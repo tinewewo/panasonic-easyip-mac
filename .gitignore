@@ -1,0 +1,13 @@
+# Build output
+PanaSetup.app/
+*.iconset/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
